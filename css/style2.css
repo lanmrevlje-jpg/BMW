@@ -114,7 +114,7 @@ body {
 /* OKNO S KODO */
 .bes {
     width: 50%;
-    min-height: 500px;
+    height: 500px;
     background-color: #080808;
     border: 2px solid #d71920;
     border-radius: 10px;
